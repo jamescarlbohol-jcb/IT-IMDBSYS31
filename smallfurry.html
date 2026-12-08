@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAWS - Small & Furry</title>
+    <link rel="stylesheet" href="smallfurry.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">
+        PAWS<span>®</span>
+        <small>FIND YOUR ANIMAL BUDDY</small>
+    </a>
+
+    <nav class="main-nav">
+        <div class="nav-dropdown">
+            <button class="dropdown-toggle" id="petDropdown">
+                FIND A PET <span class="arrow"></span>
+            </button>
+            <div class="dropdown-menu" id="petMenu">
+                <div class="dropdown-heading">Find Your New Companion</div>
+                <a href="dogsFrontPage.html" class="dropdown-item">🐶 Dogs</a>
+                <a href="cats.html" class="dropdown-item">🐱 Cats</a>
+                <a href="rabbits.html" class="dropdown-item">🐰 Rabbits</a>
+                <a href="smallfurry.html" class="dropdown-item">🐹 Small & Furry</a>
+                <a href="birds.html" class="dropdown-item">🕊️ Birds</a>
+                  <a href="other-pets.html" class="dropdown-item">🐠 Other Pets</a>
+            </div>
+        </div>
+
+        <div class="nav-dropdown">
+            <button class="dropdown-toggle" id="aboutDropdown">
+                ALL ABOUT PETS <span class="arrow"></span>
+            </button>
+            <div class="dropdown-menu" id="aboutMenu">
+                <div class="dropdown-heading">Learn About Pets</div>
+                <a href="About.html" class="dropdown-item">About PAWS</a>
+                <a href="Adopting.html" class="dropdown-item">Adopting Pets</a>
+                <a href="Shelter.html" class="dropdown-item">Animal Shelters & Rescues</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="nav-right">
+        <a href="favorites.html" class="favorite" title="Favorites">♡</a>
+     <a href="signin.html" class="signin-btn">
+    <i data-lucide="user-round"></i>♟SIGN IN
+</a>
+    </div>
+</header>
+
+<div class="promo-banner">
+    Every little friend deserves a loving home. Find your perfect companion today!
+</div>
+
+<section class="hero">
+    <div class="hero-content">
+        <span class="hero-tag">SMALL FRIENDS, BIG LOVE</span>
+        <h1>Meet Your New <span>Small & Furry</span> Friend</h1>
+        <p>
+            From playful hamsters to gentle guinea pigs, discover small animals
+            looking for a safe, caring, and loving forever home.
+        </p>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1425082661705-1834bfd09dca?w=900" alt="Small furry animal">
+    </div>
+</section>
+
+<section class="search-section">
+    <div class="search-box">
+        <div class="search-input">
+            <label for="petSearch">Search by animal, name, or breed</label>
+            <input type="text" id="petSearch" placeholder="Try hamster, guinea pig, or Milo...">
+        </div>
+
+        <div class="search-input">
+            <label for="location">Location</label>
+            <input type="text" id="location" placeholder="Enter city or ZIP code">
+        </div>
+
+        <button id="searchButton">SEARCH</button>
+    </div>
+</section>
+
+<main class="page-container">
+
+    <aside class="sidebar">
+        <div class="sidebar-heading">
+            <h2>Filter Pets</h2>
+            <p>Find a small companion that matches your lifestyle.</p>
+        </div>
+
+        <button class="clear-filters" id="clearFilters">Clear All Filters</button>
+
+        <div class="filter-group open">
+            <button class="filter-toggle">Animal Type <span>−</span></button>
+            <div class="filter-options">
+                <label><input type="checkbox" value="Hamster" data-filter="type"> Hamsters</label>
+                <label><input type="checkbox" value="Guinea Pig" data-filter="type"> Guinea Pigs</label>
+                <label><input type="checkbox" value="Gerbil" data-filter="type"> Gerbils</label>
+                <label><input type="checkbox" value="Ferret" data-filter="type"> Ferrets</label>
+                <label><input type="checkbox" value="Mouse" data-filter="type"> Mice</label>
+                <label><input type="checkbox" value="Rat" data-filter="type"> Rats</label>
+                <label><input type="checkbox" value="Chinchilla" data-filter="type"> Chinchillas</label>
+            </div>
+        </div>
+
+        <div class="filter-group">
+            <button class="filter-toggle">Age <span>+</span></button>
+            <div class="filter-options">
+                <label><input type="checkbox" value="Baby" data-filter="age"> Baby</label>
+                <label><input type="checkbox" value="Young" data-filter="age"> Young</label>
+                <label><input type="checkbox" value="Adult" data-filter="age"> Adult</label>
+                <label><input type="checkbox" value="Senior" data-filter="age"> Senior</label>
+            </div>
+        </div>
+
+        <div class="filter-group">
+            <button class="filter-toggle">Gender <span>+</span></button>
+            <div class="filter-options">
+                <label><input type="checkbox" value="Male" data-filter="gender"> Male</label>
+                <label><input type="checkbox" value="Female" data-filter="gender"> Female</label>
+            </div>
+        </div>
+
+        <div class="filter-group">
+            <button class="filter-toggle">Size <span>+</span></button>
+            <div class="filter-options">
+                <label><input type="checkbox" value="Small" data-filter="size"> Small</label>
+                <label><input type="checkbox" value="Medium" data-filter="size"> Medium</label>
+            </div>
+        </div>
+    </aside>
+
+    <section class="results-section">
+        <div class="results-heading">
+            <div>
+                <span class="section-label">FIND YOUR COMPANION</span>
+                <h2>Small & Furry Animals</h2>
+                <p>Meet adorable little friends waiting for a loving home.</p>
+            </div>
+
+            <div class="result-count">
+                <strong id="resultCount">7</strong>
+                <span>Pets Available</span>
+            </div>
+        </div>
+
+        <div class="results-toolbar">
+            <span>Available small animals</span>
+            <select id="sortPets">
+                <option value="default">Sort By: Featured</option>
+                <option value="name">Name: A to Z</option>
+                <option value="name-desc">Name: Z to A</option>
+            </select>
+        </div>
+
+        <div class="pet-grid" id="petGrid">
+
+            <article class="pet-card" data-name="milo" data-type="Hamster" data-age="Young" data-gender="Male" data-size="Small">
+                <div class="pet-image">
+                    <img src="https://images.unsplash.com/photo-1425082661705-1834bfd09dca?w=700" alt="Milo the hamster">
+                    <span class="pet-status">Available</span>
+                    <button class="heart-button" aria-label="Add Milo to favorites">♡</button>
+                </div>
+                <div class="pet-info">
+                    <h3>Milo</h3>
+                    <p class="pet-breed">Syrian Hamster</p>
+                    <div class="pet-details"><span>Young</span><span>Male</span><span>Small</span></div>
+                    <p class="pet-description">A curious little hamster who loves exploring and running on his wheel.</p>
+                    <button class="view-profile">VIEW PROFILE</button>
+                </div>
+            </article>
+
+            <article class="pet-card" data-name="peanut" data-type="Guinea Pig" data-age="Adult" data-gender="Female" data-size="Medium">
+                <div class="pet-image">
+                    <img src="https://images.unsplash.com/photo-1548767797-d8c844163c4c?w=700" alt="Peanut the guinea pig">
+                    <span class="pet-status">Available</span>
+                    <button class="heart-button" aria-label="Add Peanut to favorites">♡</button>
+                </div>
+                <div class="pet-info">
+                    <h3>Peanut</h3>
+                    <p class="pet-breed">American Guinea Pig</p>
+                    <div class="pet-details"><span>Adult</span><span>Female</span><span>Medium</span></div>
+                    <p class="pet-description">A sweet and friendly guinea pig who enjoys gentle attention.</p>
+                    <button class="view-profile">VIEW PROFILE</button>
+                </div>
+            </article>
+
+            <article class="pet-card" data-name="coco" data-type="Gerbil" data-age="Baby" data-gender="Male" data-size="Small">
+                <div class="pet-image">
+                    <img src="https://images.unsplash.com/photo-1540573133985-87b6da6d54a9?w=700" alt="Coco the gerbil">
+                    <span class="pet-status">Available</span>
+                    <button class="heart-button" aria-label="Add Coco to favorites">♡</button>
+                </div>
+                <div class="pet-info">
+                    <h3>Coco</h3>
+                    <p class="pet-breed">Mongolian Gerbil</p>
+                    <div class="pet-details"><span>Baby</span><span>Male</span><span>Small</span></div>
+                    <p class="pet-description">An energetic little friend who loves digging and exploring.</p>
+                    <button class="view-profile">VIEW PROFILE</button>
+                </div>
+            </article>
+
+            <article class="pet-card" data-name="snowy" data-type="Ferret" data-age="Young" data-gender="Female" data-size="Medium">
+                <div class="pet-image">
+                    <img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?w=700" alt="Snowy the ferret">
+                    <span class="pet-status">Available</span>
+                    <button class="heart-button" aria-label="Add Snowy to favorites">♡</button>
+                </div>
+                <div class="pet-info">
+                    <h3>Snowy</h3>
+                    <p class="pet-breed">Domestic Ferret</p>
+                    <div class="pet-details"><span>Young</span><span>Female</span><span>Medium</span></div>
+                    <p class="pet-description">A playful and curious ferret with a cheerful personality.</p>
+                    <button class="view-profile">VIEW PROFILE</button>
+                </div>
+            </article>
+
+            <article class="pet-card" data-name="oreo" data-type="Mouse" data-age="Adult" data-gender="Male" data-size="Small">
+                <div class="pet-image">
+                    <img src="https://images.unsplash.com/photo-1535241749838-299277b6305f?w=700" alt="Oreo the mouse">
+                    <span class="pet-status">Available</span>
+                    <button class="heart-button" aria-label="Add Oreo to favorites">♡</button>
+                </div>
+                <div class="pet-info">
+                    <h3>Oreo</h3>
+                    <p class="pet-breed">Fancy Mouse</p>
+                    <div class="pet-details"><span>Adult</span><span>Male</span><span>Small</span></div>
+                    <p class="pet-description">A gentle mouse who enjoys a quiet environment and treats.</p>
+                    <button class="view-profile">VIEW PROFILE</button>
+                </div>
+            </article>
+
+            <article class="pet-card" data-name="rocky" data-type="Rat" data-age="Young" data-gender="Male" data-size="Small">
+                <div class="pet-image">
+                    <img src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?w=700" alt="Rocky the pet rat">
+                    <span class="pet-status">Available</span>
+                    <button class="heart-button" aria-label="Add Rocky to favorites">♡</button>
+                </div>
+                <div class="pet-info">
+                    <h3>Rocky</h3>
+                    <p class="pet-breed">Fancy Rat</p>
+                    <div class="pet-details"><span>Young</span><span>Male</span><span>Small</span></div>
+                    <p class="pet-description">A smart and social little companion who loves interaction.</p>
+                    <button class="view-profile">VIEW PROFILE</button>
+                </div>
+            </article>
+
+            <article class="pet-card" data-name="luna" data-type="Chinchilla" data-age="Adult" data-gender="Female" data-size="Medium">
+                <div class="pet-image">
+                    <img src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?w=700" alt="Luna the chinchilla">
+                    <span class="pet-status">Available</span>
+                    <button class="heart-button" aria-label="Add Luna to favorites">♡</button>
+                </div>
+                <div class="pet-info">
+                    <h3>Luna</h3>
+                    <p class="pet-breed">Standard Chinchilla</p>
+                    <div class="pet-details"><span>Adult</span><span>Female</span><span>Medium</span></div>
+                    <p class="pet-description">A soft and gentle chinchilla who loves a calm environment.</p>
+                    <button class="view-profile">VIEW PROFILE</button>
+                </div>
+            </article>
+
+        </div>
+
+        <div class="no-results" id="noResults" hidden>
+            <h3>No pets found</h3>
+            <p>Try changing your search or filters.</p>
+            <button id="resetSearch">Reset Search</button>
+        </div>
+    </section>
+</main>
+
+<section class="adoption-banner">
+    <div>
+        <span>MAKE A DIFFERENCE</span>
+        <h2>Small Paws, Big Hearts</h2>
+        <p>Every small animal deserves a caring home. Open your heart and give a little friend a lifetime of love.</p>
+    </div>
+    <a href="signin.html">START YOUR ADOPTION JOURNEY</a>
+</section>
+
+<footer class="footer">
+    <a href="frontpage.html" class="footer-logo">PAWS</a>
+    <p>Find your animal buddy. Give them a loving home.</p>
+    <p>© 2026 PAWS. All Rights Reserved.</p>
+</footer>
+
+<script src="smallfurry.js"></script>
+</body>
+</html>

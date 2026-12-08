@@ -1,0 +1,378 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAWS - Cats & Kittens</title>
+    <link rel="stylesheet" href="cats.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">
+        PAWS<span>®</span>
+        <small>FIND YOUR ANIMAL BUDDY</small>
+    </a>
+
+    <nav class="main-nav">
+        <div class="nav-dropdown">
+            <button type="button" class="dropdown-toggle">
+                FIND A PET <span class="arrow"></span>
+            </button>
+            <div class="dropdown-menu">
+                <div class="dropdown-heading">Find Other Pets</div>
+                <a href="dogsFrontPage.html" class="dropdown-item">🐕 Dogs</a>
+                <a href="cats.html" class="dropdown-item">🐈 Cats</a>
+                <a href="rabbits.html" class="dropdown-item">🐇 Rabbits</a>
+                <a href="smallfurry.html" class="dropdown-item">🐹 Small &amp; Furry</a>
+                <a href="birds.html" class="dropdown-item">🕊️ Birds</a>
+                <a href="other-pets.html" class="dropdown-item">🐠 Other Pets</a>
+            </div>
+        </div>
+
+        <div class="nav-dropdown">
+            <button type="button" class="dropdown-toggle">
+                ALL ABOUT PETS <span class="arrow"></span>
+            </button>
+            <div class="dropdown-menu about-menu">
+
+                <div class="about-group">
+                    <button type="button" class="about-group-toggle">
+                        Adopt or Get Involved <span class="arrow"></span>
+                    </button>
+                    <div class="about-submenu">
+                        <a href="AdoptOrGetInvolved.html">Explore Adopt or Get Involved</a>
+                        <a href="About.html">About PAWS</a>
+                        <a href="Adopting.html">Adopting Pets</a>
+                        <a href="Shelter.html">Animal Shelters &amp; Rescues</a>
+                    </div>
+                </div>
+
+                <div class="about-group">
+                    <button type="button" class="about-group-toggle">
+                        Dogs &amp; Puppies <span class="arrow"></span>
+                    </button>
+                    <div class="about-submenu">
+                        <a href="dogsFrontPage.html">Explore Dogs &amp; Puppies</a>
+                        <a href="#">Dog Breeds</a>
+                        <a href="#">Dog Health &amp; Wellness</a>
+                        <a href="#">Dog Training</a>
+                    </div>
+                </div>
+
+                <div class="about-group">
+                    <button type="button" class="about-group-toggle">
+                        Cats &amp; Kittens <span class="arrow"></span>
+                    </button>
+                    <div class="about-submenu">
+                        <a href="cats.html">Explore Cats &amp; Kittens</a>
+                        <a href="#">Cat Breeds</a>
+                        <a href="#">Cat Health &amp; Wellness</a>
+                        <a href="#">Cat Behavior</a>
+                    </div>
+                </div>
+
+                <div class="about-group">
+                    <a href="#" class="about-group-link">Other Types of Pets</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+ <div class="nav-right">
+    <a href="#" class="favorite" aria-label="Favorites">♥</a>
+    <a href="signin.html" class="signin-btn">
+        <span class="signin-icon">♟</span> SIGN IN
+    </a>
+</div>
+</header>
+
+<section class="promo-banner">
+    <p>Every cat deserves a loving home. Find your purr-fect companion today!</p>
+</section>
+
+<section class="hero">
+    <div class="hero-content">
+        <span class="hero-tag">MEET YOUR NEW BEST FRIEND</span>
+        <h1>Find Your <span>Purr-fect</span> Cat</h1>
+        <p>
+            From playful kittens to loving adult cats, discover a feline
+            companion who will bring happiness and warmth into your home.
+        </p>
+    </div>
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=1000&q=85"
+             alt="Cute cat sitting and looking at the camera">
+    </div>
+</section>
+
+<section class="search-section">
+    <div class="search-box">
+        <div class="search-input">
+            <label for="catSearch">Search cats</label>
+            <input type="text" id="catSearch" placeholder="Enter cat name or breed">
+        </div>
+
+        <div class="search-input">
+            <label for="location">Location</label>
+            <input type="text" id="location" placeholder="City or ZIP code">
+        </div>
+
+        <button id="searchButton" type="button">SEARCH CATS</button>
+    </div>
+</section>
+
+<main class="page-container">
+
+    <aside class="sidebar">
+        <div class="sidebar-heading">
+            <h2>Find Your Best Match</h2>
+            <p>Choose the qualities you are looking for in a cat.</p>
+        </div>
+
+        <button class="clear-filters" id="clearFilters" type="button">
+            Clear All Filters
+        </button>
+
+        <div class="filter-group open">
+            <button class="filter-toggle" type="button">
+                Age <span>−</span>
+            </button>
+            <div class="filter-options">
+                <label><input type="checkbox" class="age-filter" value="Baby"> Baby / Kitten</label>
+                <label><input type="checkbox" class="age-filter" value="Young"> Young</label>
+                <label><input type="checkbox" class="age-filter" value="Adult"> Adult</label>
+                <label><input type="checkbox" class="age-filter" value="Senior"> Senior</label>
+            </div>
+        </div>
+
+        <div class="filter-group">
+            <button class="filter-toggle" type="button">
+                Gender <span>+</span>
+            </button>
+            <div class="filter-options">
+                <label><input type="checkbox" class="gender-filter" value="Male"> Male</label>
+                <label><input type="checkbox" class="gender-filter" value="Female"> Female</label>
+            </div>
+        </div>
+
+        <div class="filter-group">
+            <button class="filter-toggle" type="button">
+                Size <span>+</span>
+            </button>
+            <div class="filter-options">
+                <label><input type="checkbox" class="size-filter" value="Small"> Small</label>
+                <label><input type="checkbox" class="size-filter" value="Medium"> Medium</label>
+                <label><input type="checkbox" class="size-filter" value="Large"> Large</label>
+            </div>
+        </div>
+
+        <div class="filter-group">
+            <button class="filter-toggle" type="button">
+                Coat Length <span>+</span>
+            </button>
+            <div class="filter-options">
+                <label><input type="checkbox" class="coat-filter" value="Short"> Short Hair</label>
+                <label><input type="checkbox" class="coat-filter" value="Medium"> Medium Hair</label>
+                <label><input type="checkbox" class="coat-filter" value="Long"> Long Hair</label>
+            </div>
+        </div>
+
+        <div class="filter-group">
+            <button class="filter-toggle" type="button">
+                Good With <span>+</span>
+            </button>
+            <div class="filter-options">
+                <label><input type="checkbox" class="good-filter" value="Children"> Children</label>
+                <label><input type="checkbox" class="good-filter" value="Cats"> Other Cats</label>
+                <label><input type="checkbox" class="good-filter" value="Dogs"> Dogs</label>
+            </div>
+        </div>
+    </aside>
+
+    <section class="results-section">
+
+        <div class="results-heading">
+            <div>
+                <span class="section-label">ADOPT A CAT</span>
+                <h2>Cats &amp; Kittens Available for Adoption</h2>
+                <p>Meet the cats waiting for their forever homes.</p>
+            </div>
+            <div class="result-count">
+                <strong id="catCount">6</strong>
+                <span>Pets found</span>
+            </div>
+        </div>
+
+        <div class="results-toolbar">
+            <span>Browse our adorable cats</span>
+            <select id="sortCats">
+                <option value="default">Sort: Recommended</option>
+                <option value="name">Name: A to Z</option>
+            </select>
+        </div>
+
+        <div class="cat-grid" id="catGrid">
+
+            <article class="cat-card"
+                data-name="Luna" data-breed="Persian" data-age="Baby"
+                data-gender="Female" data-size="Small" data-coat="Long"
+                data-good="Children Cats">
+
+                <div class="cat-image">
+                    <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=85" alt="Luna the cat">
+                    <span class="pet-status">Available</span>
+                    <button class="heart-button" type="button" aria-label="Add Luna to favorites">♡</button>
+                </div>
+                <div class="cat-info">
+                    <h3>Luna</h3>
+                    <p class="cat-breed">Persian · Kitten</p>
+                    <div class="cat-details">
+                        <span>♀ Female</span>
+                        <span>Baby</span>
+                    </div>
+                    <p class="cat-description">A gentle and affectionate kitten who loves cuddles.</p>
+                    <button class="view-profile" type="button">MEET LUNA</button>
+                </div>
+            </article>
+
+            <article class="cat-card"
+                data-name="Oliver" data-breed="Domestic Shorthair" data-age="Young"
+                data-gender="Male" data-size="Medium" data-coat="Short"
+                data-good="Cats Dogs">
+
+                <div class="cat-image">
+                    <img src="https://images.unsplash.com/photo-1513360371669-4adf3dd7dff8?auto=format&fit=crop&w=800&q=85" alt="Oliver the cat">
+                    <span class="pet-status">Available</span>
+                    <button class="heart-button" type="button" aria-label="Add Oliver to favorites">♡</button>
+                </div>
+                <div class="cat-info">
+                    <h3>Oliver</h3>
+                    <p class="cat-breed">Domestic Shorthair</p>
+                    <div class="cat-details">
+                        <span>♂ Male</span>
+                        <span>Young</span>
+                    </div>
+                    <p class="cat-description">A curious little explorer who enjoys playing.</p>
+                    <button class="view-profile" type="button">MEET OLIVER</button>
+                </div>
+            </article>
+
+            <article class="cat-card"
+                data-name="Mochi" data-breed="Siamese" data-age="Adult"
+                data-gender="Female" data-size="Medium" data-coat="Short"
+                data-good="Children Dogs">
+
+                <div class="cat-image">
+                    <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=800&q=85" alt="Mochi the cat">
+                    <span class="pet-status">Available</span>
+                    <button class="heart-button" type="button" aria-label="Add Mochi to favorites">♡</button>
+                </div>
+                <div class="cat-info">
+                    <h3>Mochi</h3>
+                    <p class="cat-breed">Siamese</p>
+                    <div class="cat-details">
+                        <span>♀ Female</span>
+                        <span>Adult</span>
+                    </div>
+                    <p class="cat-description">A friendly companion who loves attention.</p>
+                    <button class="view-profile" type="button">MEET MOCHI</button>
+                </div>
+            </article>
+
+            <article class="cat-card"
+                data-name="Simba" data-breed="Maine Coon" data-age="Young"
+                data-gender="Male" data-size="Large" data-coat="Long"
+                data-good="Children Cats">
+
+                <div class="cat-image">
+                    <img src="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?auto=format&fit=crop&w=800&q=85" alt="Simba the cat">
+                    <span class="pet-status">Available</span>
+                    <button class="heart-button" type="button" aria-label="Add Simba to favorites">♡</button>
+                </div>
+                <div class="cat-info">
+                    <h3>Simba</h3>
+                    <p class="cat-breed">Maine Coon</p>
+                    <div class="cat-details">
+                        <span>♂ Male</span>
+                        <span>Young</span>
+                    </div>
+                    <p class="cat-description">A fluffy and playful cat with a big personality.</p>
+                    <button class="view-profile" type="button">MEET SIMBA</button>
+                </div>
+            </article>
+
+            <article class="cat-card"
+                data-name="Cleo" data-breed="Domestic Shorthair" data-age="Senior"
+                data-gender="Female" data-size="Small" data-coat="Short"
+                data-good="Children Cats">
+
+                <div class="cat-image">
+                    <img src="https://images.unsplash.com/photo-1495360010541-f48722b34f7d?auto=format&fit=crop&w=800&q=85" alt="Cleo the cat">
+                    <span class="pet-status">Available</span>
+                    <button class="heart-button" type="button" aria-label="Add Cleo to favorites">♡</button>
+                </div>
+                <div class="cat-info">
+                    <h3>Cleo</h3>
+                    <p class="cat-breed">Domestic Shorthair</p>
+                    <div class="cat-details">
+                        <span>♀ Female</span>
+                        <span>Senior</span>
+                    </div>
+                    <p class="cat-description">A calm and sweet cat looking for a peaceful home.</p>
+                    <button class="view-profile" type="button">MEET CLEO</button>
+                </div>
+            </article>
+
+            <article class="cat-card"
+                data-name="Milo" data-breed="Ragdoll" data-age="Adult"
+                data-gender="Male" data-size="Large" data-coat="Long"
+                data-good="Children Dogs Cats">
+
+                <div class="cat-image">
+                    <img src="https://images.unsplash.com/photo-1495360010541-f48722b34f7d?auto=format&fit=crop&w=800&q=85" alt="Milo the cat">
+                    <span class="pet-status">Available</span>
+                    <button class="heart-button" type="button" aria-label="Add Milo to favorites">♡</button>
+                </div>
+                <div class="cat-info">
+                    <h3>Milo</h3>
+                    <p class="cat-breed">Ragdoll</p>
+                    <div class="cat-details">
+                        <span>♂ Male</span>
+                        <span>Adult</span>
+                    </div>
+                    <p class="cat-description">A relaxed and loving cat who enjoys being around people.</p>
+                    <button class="view-profile" type="button">MEET MILO</button>
+                </div>
+            </article>
+
+        </div>
+
+        <div class="no-results" id="noResults" style="display:none;">
+            <h3>No cats found</h3>
+            <p>Try changing your search or filters to find your perfect companion.</p>
+            <button type="button" id="resetSearch">Show All Cats</button>
+        </div>
+
+    </section>
+</main>
+
+<section class="adoption-banner">
+    <div>
+        <span>OPEN YOUR HEART</span>
+        <h2>A Loving Home Changes Everything.</h2>
+        <p>Give a cat a second chance at happiness. Your new best friend might be waiting for you.</p>
+    </div>
+    <a href="Adopting.html">LEARN ABOUT ADOPTION</a>
+</section>
+
+<footer class="footer">
+    <a href="frontpage.html" class="footer-logo">PAWS®</a>
+    <p>Find your animal buddy. Give them a forever home.</p>
+    <p>© 2026 PAWS. All rights reserved.</p>
+</footer>
+
+<script src="cats.js"></script>
+</body>
+</html>

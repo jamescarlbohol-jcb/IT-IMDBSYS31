@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAWS - Dogs & Puppies for Adoption</title>
+    <link rel="stylesheet" href="dogs.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">
+        PAWS<span>®</span>
+        <small>FIND YOUR ANIMAL BUDDY</small>
+    </a>
+
+    <nav class="main-nav">
+        <div class="nav-dropdown">
+            <button type="button" class="dropdown-toggle">
+                FIND A PET <span class="arrow"></span>
+            </button>
+            <div class="dropdown-menu">
+                <div class="dropdown-heading">Find Other Pets</div>
+                <a href="dogsFrontPage.html" class="dropdown-item">🐕 Dogs</a>
+                <a href="cats.html" class="dropdown-item">🐈 Cats</a>
+                <a href="rabbits.html" class="dropdown-item">🐇 Rabbits</a>
+                <a href="smallfurry.html" class="dropdown-item">🐹 Small &amp; Furry</a>
+                <a href="birds.html" class="dropdown-item">🕊️ Birds</a>
+                <a href="other-pets.html" class="dropdown-item">🐠 Other Pets</a>
+            </div>
+        </div>
+
+        <div class="nav-dropdown">
+            <button type="button" class="dropdown-toggle">
+                ALL ABOUT PETS <span class="arrow"></span>
+            </button>
+
+            <div class="dropdown-menu about-menu">
+                <div class="about-group">
+                    <button type="button" class="about-group-toggle">
+                        Adopt or Get Involved <span class="arrow"></span>
+                    </button>
+                    <div class="about-submenu">
+                        <a href="AdoptOrGetInvolved.html">Explore Adopt or Get Involved</a>
+                        <a href="About.html">About PAWS</a>
+                        <a href="Adopting.html">Adopting Pets</a>
+                        <a href="Shelter.html">Animal Shelters &amp; Rescues</a>
+                    </div>
+                </div>
+
+                <div class="about-group">
+                    <button type="button" class="about-group-toggle">
+                        Dogs &amp; Puppies <span class="arrow"></span>
+                    </button>
+                    <div class="about-submenu">
+                        <a href="dogsFrontPage.html">Explore Dogs &amp; Puppies</a>
+                        <a href="#">Dog Breeds</a>
+                        <a href="#">Dog Health &amp; Wellness</a>
+                        <a href="#">Dog Training</a>
+                    </div>
+                </div>
+
+                <div class="about-group">
+                    <button type="button" class="about-group-toggle">
+                        Cats &amp; Kittens <span class="arrow"></span>
+                    </button>
+                    <div class="about-submenu">
+                        <a href="cats.html">Explore Cats &amp; Kittens</a>
+                        <a href="#">Cat Breeds</a>
+                        <a href="#">Cat Health &amp; Wellness</a>
+                        <a href="#">Cat Training</a>
+                    </div>
+                </div>
+
+                <div class="about-group">
+                    <a href="#" class="about-group-link">Other Types of Pets</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="nav-right">
+        <a href="#" class="favorite" aria-label="Favorites">♥</a>
+        <a href="signin.html" class="signin-btn">♟ SIGN IN</a>
+    </div>
+</header>
+
+<!-- SEARCH BAR -->
+<section class="search-bar">
+    <div class="search-control">
+        <label for="petType">Pet Type</label>
+        <select id="petType">
+            <option value="Dog">Dogs</option>
+            <option value="Cat">Cats</option>
+            <option value="Other">Other Animals</option>
+        </select>
+    </div>
+
+    <div class="search-control">
+        <label for="distance">Distance</label>
+        <select id="distance">
+            <option>100 miles</option>
+            <option>25 miles</option>
+            <option>50 miles</option>
+            <option>250 miles</option>
+        </select>
+    </div>
+
+    <div class="search-control location-control">
+        <label for="location">Location</label>
+        <input type="text" id="location" placeholder="Enter City, State, or ZIP">
+    </div>
+</section>
+
+<!-- MAIN CONTENT -->
+<main class="page-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="best-match-card">
+            <div class="match-top">
+                <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=150" alt="Dog">
+                <div>
+                    <h3>Find Your Best Match</h3>
+                    <p>It only takes 60 seconds!</p>
+                </div>
+            </div>
+            <button class="purple-button">GET STARTED</button>
+        </div>
+
+        <div class="filters">
+            <div class="filter-heading">
+                <h2>Filters</h2>
+                <button id="clearFilters">Clear All</button>
+            </div>
+
+            <label class="include-filter">
+                <input type="checkbox" id="specialNeeds">
+                <span>Include out-of-state pets</span>
+            </label>
+
+            <div class="filter-group">
+                <button class="filter-toggle">♧ &nbsp; Breed <span>⌄</span></button>
+                <div class="filter-options">
+                    <label><input type="checkbox" value="Labrador" class="breed-filter"> Labrador Retriever</label>
+                    <label><input type="checkbox" value="Beagle" class="breed-filter"> Beagle</label>
+                    <label><input type="checkbox" value="Husky" class="breed-filter"> Husky</label>
+                    <label><input type="checkbox" value="Bulldog" class="breed-filter"> Bulldog</label>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <button class="filter-toggle">♟ &nbsp; Age <span>⌄</span></button>
+                <div class="filter-options">
+                    <label><input type="checkbox" value="Baby" class="age-filter"> Baby</label>
+                    <label><input type="checkbox" value="Young" class="age-filter"> Young</label>
+                    <label><input type="checkbox" value="Adult" class="age-filter"> Adult</label>
+                    <label><input type="checkbox" value="Senior" class="age-filter"> Senior</label>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <button class="filter-toggle">♧ &nbsp; Size <span>⌄</span></button>
+                <div class="filter-options">
+                    <label><input type="checkbox"> Small</label>
+                    <label><input type="checkbox"> Medium</label>
+                    <label><input type="checkbox"> Large</label>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <button class="filter-toggle">♀ &nbsp; Gender <span>⌄</span></button>
+                <div class="filter-options">
+                    <label><input type="checkbox" value="Male" class="gender-filter"> Male</label>
+                    <label><input type="checkbox" value="Female" class="gender-filter"> Female</label>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <button class="filter-toggle">♧ &nbsp; Good With <span>⌄</span></button>
+                <div class="filter-options">
+                    <label><input type="checkbox"> Children</label>
+                    <label><input type="checkbox"> Dogs</label>
+                    <label><input type="checkbox"> Cats</label>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <button class="filter-toggle">◆ &nbsp; Coat Length <span>⌄</span></button>
+                <div class="filter-options">
+                    <label><input type="checkbox"> Short</label>
+                    <label><input type="checkbox"> Medium</label>
+                    <label><input type="checkbox"> Long</label>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <button class="filter-toggle">◉ &nbsp; Color <span>⌄</span></button>
+                <div class="filter-options">
+                    <label><input type="checkbox"> Black</label>
+                    <label><input type="checkbox"> White</label>
+                    <label><input type="checkbox"> Brown</label>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <button class="filter-toggle">♧ &nbsp; Care & Behavior <span>⌄</span></button>
+                <div class="filter-options">
+                    <label><input type="checkbox"> House-trained</label>
+                    <label><input type="checkbox"> Special needs</label>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <button class="filter-toggle">▣ &nbsp; Days Listed <span>⌄</span></button>
+                <div class="filter-options">
+                    <label><input type="checkbox"> Less than 7 days</label>
+                    <label><input type="checkbox"> Less than 30 days</label>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <button class="filter-toggle">⌂ &nbsp; Shelter or Rescue <span>⌄</span></button>
+                <div class="filter-options">
+                    <label><input type="checkbox"> Shelters</label>
+                    <label><input type="checkbox"> Rescues</label>
+                </div>
+            </div>
+
+            <div class="shelter-search">
+                <input type="text" id="shelterSearch" placeholder="Pet Name or Type here...">
+                <button id="shelterSearchBtn">⌕</button>
+            </div>
+        </div>
+    </aside>
+
+    <!-- PET RESULTS -->
+    <section class="results">
+
+        <div class="results-heading">
+            <h1>Dogs & Puppies for Adoption Near You</h1>
+
+            <div class="results-toolbar">
+                <div>
+                    <strong id="petCount">7</strong>
+                    <span>pet results</span>
+                    <button class="search-radius">EDIT SEARCH</button>
+                </div>
+
+                <div class="sort-control">
+                    <label for="sortPets">Sort By:</label>
+                    <select id="sortPets">
+                        <option value="newest">Newest</option>
+                        <option value="name">Name</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="pet-grid" id="petGrid">
+
+            <!-- DOG 1 -->
+            <article class="pet-card" data-name="Congo" data-age="Adult" data-gender="Male" data-breed="Labrador">
+                <div class="pet-image">
+                    <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=500" alt="Congo the dog">
+                    <button class="heart-button">♡</button>
+                </div>
+                <div class="pet-info">
+                    <h3>Congo</h3>
+                    <span class="distance">0 miles</span>
+                    <p>Adult · Male</p>
+                    <p>Black Labrador Retriever</p>
+                </div>
+                <div class="pet-actions">
+                    <button class="view-profile">VIEW PROFILE</button>
+                    <button class="favorite-button">♧ &nbsp; PET A PET</button>
+                </div>
+            </article>
+
+            <!-- DOG 2 -->
+            <article class="pet-card" data-name="Shrek" data-age="Adult" data-gender="Male" data-breed="Beagle">
+                <div class="pet-image">
+                    <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=500" alt="Shrek the dog">
+                    <button class="heart-button">♡</button>
+                </div>
+                <div class="pet-info">
+                    <h3>Shrek</h3>
+                    <span class="distance">0 miles</span>
+                    <p>Adult · Male</p>
+                    <p>American Foxhound Beagle</p>
+                </div>
+                <div class="pet-actions">
+                    <button class="view-profile">VIEW PROFILE</button>
+                    <button class="favorite-button">♧ &nbsp; PET A PET</button>
+                </div>
+            </article>
+
+            <!-- DOG 3 -->
+            <article class="pet-card" data-name="Kollita" data-age="Adult" data-gender="Male" data-breed="Labrador">
+                <div class="pet-image">
+                    <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?w=500" alt="Kollita the dog">
+                    <button class="heart-button">♡</button>
+                </div>
+                <div class="pet-info">
+                    <h3>Kollita</h3>
+                    <span class="distance">0 miles</span>
+                    <p>Adult · Male</p>
+                    <p>Black Labrador Retriever</p>
+                </div>
+                <div class="pet-actions">
+                    <button class="view-profile">VIEW PROFILE</button>
+                    <button class="favorite-button">♧ &nbsp; PET A PET</button>
+                </div>
+            </article>
+
+            <!-- MATCH BANNER -->
+            <div class="match-banner">
+                <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=200" alt="Dog">
+                <div>
+                    <strong>Find Your Best Match</strong>
+                    <span> / It only takes 60 seconds!</span>
+                </div>
+                <button>TAKE THE QUIZ</button>
+            </div>
+
+            <!-- DOG 4 -->
+            <article class="pet-card" data-name="Ghost" data-age="Adult" data-gender="Male" data-breed="Husky">
+                <div class="pet-image">
+                    <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=500" alt="Ghost the dog">
+                    <button class="heart-button">♡</button>
+                </div>
+                <div class="pet-info">
+                    <h3>Ghost</h3>
+                    <span class="distance">0 miles</span>
+                    <p>Adult · Male</p>
+                    <p>Husky</p>
+                </div>
+                <div class="pet-actions">
+                    <button class="view-profile">VIEW PROFILE</button>
+                    <button class="favorite-button">♧ &nbsp; PET A PET</button>
+                </div>
+            </article>
+
+            <!-- DOG 5 -->
+            <article class="pet-card" data-name="Coutabuo" data-age="Young" data-gender="Female" data-breed="Beagle">
+                <div class="pet-image">
+                    <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?w=500" alt="Coutabuo the dog">
+                    <button class="heart-button">♡</button>
+                </div>
+                <div class="pet-info">
+                    <h3>Coutabuo</h3>
+                    <span class="distance">0 miles</span>
+                    <p>Young · Female</p>
+                    <p>Beagle</p>
+                </div>
+                <div class="pet-actions">
+                    <button class="view-profile">VIEW PROFILE</button>
+                    <button class="favorite-button">♧ &nbsp; PET A PET</button>
+                </div>
+            </article>
+
+            <!-- DOG 6 -->
+            <article class="pet-card" data-name="Hannah" data-age="Adult" data-gender="Female" data-breed="Bulldog">
+                <div class="pet-image">
+                    <img src="https://images.unsplash.com/photo-1530281700549-e82e7bf110d6?w=500" alt="Hannah the dog">
+                    <button class="heart-button">♡</button>
+                </div>
+                <div class="pet-info">
+                    <h3>Hannah</h3>
+                    <span class="distance">0 miles</span>
+                    <p>Adult · Female</p>
+                    <p>Australian Cattle Dog / Blue Heeler</p>
+                </div>
+                <div class="pet-actions">
+                    <button class="view-profile">VIEW PROFILE</button>
+                    <button class="favorite-button">♧ &nbsp; PET A PET</button>
+                </div>
+            </article>
+
+            <!-- ADVERTISEMENT -->
+            <div class="advertisement">Advertisement</div>
+
+            <!-- FEATURED ARTICLE -->
+            <article class="featured-card">
+                <div class="featured-icon">♧</div>
+                <div class="featured-info">
+                    <h3>How to Introduce a New Dog</h3>
+                    <p>Learn how with these tips.</p>
+                    <button>READ MORE</button>
+                </div>
+            </article>
+
+            <!-- DOG 7 -->
+            <article class="pet-card" data-name="Caspar" data-age="Adult" data-gender="Male" data-breed="Labrador">
+                <div class="pet-image">
+                    <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=500" alt="Caspar the dog">
+                    <button class="heart-button">♡</button>
+                </div>
+                <div class="pet-info">
+                    <h3>Caspar</h3>
+                    <span class="distance">0 miles</span>
+                    <p>Adult · Male</p>
+                    <p>Labrador Retriever / Pit Bull Terrier</p>
+                </div>
+                <div class="pet-actions">
+                    <button class="view-profile">VIEW PROFILE</button>
+                    <button class="favorite-button">♧ &nbsp; PET A PET</button>
+                </div>
+            </article>
+
+        </div>
+
+        <p class="no-results" id="noResults">No pets found. Try changing your filters.</p>
+    </section>
+</main>
+
+<script src="dogs.js"></script>
+</body>
+</html>
